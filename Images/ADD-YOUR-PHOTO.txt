@@ -1,0 +1,11 @@
+YOUR PORTRAIT
+
+Add your portrait image to this folder and name it exactly:
+nesta-portrait.webp
+
+Recommended: vertical portrait, 4:5 ratio, at least 800 x 1000 px.
+The About section will display it automatically. If the file is absent, the portfolio shows a designed placeholder.
+
+Original project preview paths are preserved:
+- image elegance.png
+- image.png
